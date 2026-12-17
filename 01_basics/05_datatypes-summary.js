@@ -53,3 +53,28 @@ const myFunction = function(){
 //bigint -> bigint
 
 console.log(typeof bigNumber);
+
+
+
+// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//Stack (Primitive), Heap (Non-Primitive)
+
+let myYoutubename = "xyz";
+let anotherName =  myYoutubename;
+anotherName = "cac"
+
+console.log(anotherName);
+console.log(myYoutubename);
+
+let userOne = {
+    email: "user@google.com",
+    upi: "user@ybl"
+}
+
+let userTwo = userOne;
+
+userTwo.email = "souvik@google.com"
+
+console.log(userOne.email);
+console.log(userTwo.email);
+
